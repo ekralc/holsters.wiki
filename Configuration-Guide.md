@@ -69,4 +69,4 @@ This configuration file relies on the use of [Lua tables](http://lua-users.org/w
     },
     ```
 
-The resource comes with a fully working config file that is ready for you to edit. Take a look at it [here](config.lua)  to see more examples of how the configuration works. 
+The resource comes with a fully working config file that is ready for you to edit. Take a look at it [here](../blob/master/config.lua)  to see more examples of how the configuration works. 
