@@ -12,18 +12,18 @@ This configuration file relies on the use of [Lua tables](http://lua-users.org/w
 
     | Component ID  | Lambda Menu | Simple Trainer |
     | ------------- | ------------- | --------|
-    | 0  | Head/Face  | TBA |
-    | 1  | Beard/Mask  | TBA |
-    | 2  | Hair/Hat  | TBA |
-    | 3  | Top  | TBA |
-    | 4  | Legs  | TBA |
-    | 5  | Accessory/Gloves  | TBA |
-    | 6  | Accessory/Shoes  | TBA |
+    | 0  | Head/Face  | Head |
+    | 1  | Beard/Mask  | Beard |
+    | 2  | Hair/Hat  | Hair |
+    | 3  | Top  | Upper |
+    | 4  | Legs  | Lower |
+    | 5  | Accessory/Gloves  | Hands |
+    | 6  | Accessory/Shoes  | Shoes |
     | 7  | Neck  | Teeth 
-    | 8  | Shirt  | TBA |
-    | 9  | Accessory  | TBA |
-    | 10  | Badges  | TBA |
-    | 11  | Shirt/Jacket | TBA |
+    | 8  | Shirt  | Accessory |
+    | 9  | Accessory  | Accessory 2 |
+    | 10  | Badges  | Badges |
+    | 11  | Shirt/Jacket | Shirt Overlay |
 
     Most of the holsters will either be in the Neck (7) or Accessory (9) categories.
 
