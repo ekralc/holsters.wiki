@@ -45,6 +45,7 @@ This configuration file relies on the use of [Lua tables](http://lua-users.org/w
     The configuration follows a common format:
     ```lua
     ["ped name"] = {
+      ["enabled"] = true -- This is an optional field
       ["components"] = {
         [component ID] = {
           [holster with handgun] = empty holster,
